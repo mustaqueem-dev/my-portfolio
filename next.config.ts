@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  output: 'export',  // Static HTML generate karne ke liye
+  output: 'export',  // <--- YE LINE SABSE ZAROORI HAI
   images: {
     unoptimized: true,
   },
