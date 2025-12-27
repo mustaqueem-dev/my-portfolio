@@ -1,12 +1,17 @@
 import type { NextConfig } from "next";
 
+// Yahan apne repo ka naam likho (bina slash ke)
+const repoName = "mustaqueem-dev.github.io"; 
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  output: 'export',  // <--- YE LINE SABSE ZAROORI HAI
+  output: 'export',
+  
+  
+  basePath: process.env.NODE_ENV === 'production' ? `/${repoName}` : '',
+  
   images: {
     unoptimized: true,
   },
-  basePath: "/mustaqueem-dev.github.io"
 };
 
 export default nextConfig;
