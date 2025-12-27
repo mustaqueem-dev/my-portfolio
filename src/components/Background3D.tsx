@@ -3,18 +3,22 @@
 import { useRef, useMemo } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import { Points, PointMaterial } from '@react-three/drei';
-import * as random from 'maath/random/dist/maath-random.cjs'; // You might need to install maath: npm i maath
+// @ts-ignore - Ignoring type check for maath to prevent build errors
+import * as random from 'maath/random/dist/maath-random.cjs';
 
 function StarField(props: any) {
-  const ref = useRef<any>();
+  // FIXED: Added null as initial value
+  const ref = useRef<any>(null);
   
   // Generate 5000 particles in a sphere
   const sphere = useMemo(() => random.inSphere(new Float32Array(5000), { radius: 1.5 }), []);
 
   useFrame((state, delta) => {
     // Rotation Animation
-    ref.current.rotation.x -= delta / 10;
-    ref.current.rotation.y -= delta / 15;
+    if (ref.current) {
+      ref.current.rotation.x -= delta / 10;
+      ref.current.rotation.y -= delta / 15;
+    }
   });
 
   return (
