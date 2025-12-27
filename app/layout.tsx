@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Orbitron } from "next/font/google"; // Import Orbitron for headers
-import "./globals.css";
-
+import "./globals.css"; // <--- Ye line honi chahiye!
 const inter = Inter({ subsets: ["latin"], variable: '--font-inter' });
 const orbitron = Orbitron({ subsets: ["latin"], variable: '--font-orbitron' });
 

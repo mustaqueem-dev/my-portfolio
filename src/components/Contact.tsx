@@ -34,7 +34,7 @@ export default function Contact() {
           
           {/* Email Button (Primary) */}
           <motion.a 
-            href="mailto:contact@mustaqueem.dev"
+            href="mailto:mustaqueem.dev@gmail.com"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             className="group relative px-8 py-4 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-full font-bold text-white text-lg shadow-[0_0_30px_rgba(34,211,238,0.3)] overflow-hidden"
@@ -49,9 +49,9 @@ export default function Contact() {
           {/* Social Links (Secondary) */}
           <div className="flex gap-4">
             {[
-              { icon: Github, href: "https://github.com", label: "GitHub" },
-              { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-              { icon: Twitter, href: "https://twitter.com", label: "Twitter" }
+              { icon: Github, href: "https://github.com/mustaqueem-dev", label: "GitHub" },
+              { icon: Linkedin, href: "https://www.linkedin.com/in/md-mustaqueem-2895813a3/", label: "LinkedIn" },
+              { icon: Twitter, href: "https://x.com/mustaqueem_dev", label: "Twitter" }
             ].map((social, idx) => (
               <motion.a
                 key={idx}

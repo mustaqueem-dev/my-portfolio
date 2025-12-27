@@ -1,4 +1,6 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 @layer utilities {
   .glass-card {
@@ -14,8 +16,8 @@
   }
 
   .neon-border {
-    box-shadow: 0 0 5px theme('colors.cyan.400'), inset 0 0 5px theme('colors.cyan.400');
-  }
+  box-shadow: 0 0 5px #22d3ee, inset 0 0 5px #22d3ee;
+}
 }
 
 /* Custom Scrollbar for Chrome/Safari/Webkit */
