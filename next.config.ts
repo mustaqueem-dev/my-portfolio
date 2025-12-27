@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  basePath: "/mustaqueem-dev.github.io"
 };
 
 export default nextConfig;
